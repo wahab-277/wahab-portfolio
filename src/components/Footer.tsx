@@ -18,8 +18,8 @@ export default function Footer() {
           <a href={`mailto:${PROFILE.email}`} className="hover:text-white">Email</a>
         </div>
       </div>
-      <AiChatWidget />
+ <AiChatWidget/>
     </footer>
-
+   
   );
 }
